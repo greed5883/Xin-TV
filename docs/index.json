@@ -1,5 +1,5 @@
 {
-  "spider": "http://oss4liview.moji.com/thd_file/2026/12/17/74a8b1cf80050a3170e365ac2bf8e255.jpg;md5;7fc76759d759b57c3b88278243182e6a",
+  "spider": "http://oss4liview.moji.com/thd_file/2026/12/18/2dc2895ed77d94cfb368acd4bae8cde7.jpg;md5;eccfaa9c5738fe1b4941586f8558416b",
   "logo": "https://cdn.nodeimage.com/i/lo01tot3TWz5BjT49GofbbcW80bQLHxi.jpg",
   "sites": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "Xin | 更新日期: 2026-12-18",
+      "name": "Xin | 更新日期: 2026-12-19",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
